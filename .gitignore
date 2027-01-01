@@ -1,0 +1,28 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Husky / Commitlint
+node_modules/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Kaggle Data, Temp Notebooks & Submission Outputs (keep repo clean with main notebooks & guides only)
+**/data/
+data/
+**/catboost_info/
+catboost_info/
+*_kaggle.ipynb
+*.csv
+*.zip
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
